@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="a4c6fce62c4b4793839eb686dea05e56" Name="Diagram1">
+        <EntityTypeShape EntityType="djoosModel.Apparats" Width="1.5" PointX="3" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="djoosModel.Products" Width="1.5" PointX="3" PointY="7.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="djoosModel.Role" Width="1.5" PointX="7.75" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="djoosModel.Sends" Width="1.5" PointX="5.25" PointY="2.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="djoosModel.Service" Width="1.5" PointX="5.25" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="djoosModel.Status" Width="1.5" PointX="0.75" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="djoosModel.sysdiagrams" Width="1.5" PointX="7.75" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="djoosModel.Users" Width="1.5" PointX="10" PointY="1" IsExpanded="true" />
+        <AssociationConnector Association="djoosModel.FK_Apparats_Status" ManuallyRouted="false" />
+        <AssociationConnector Association="djoosModel.FK_Sends_Apparats" ManuallyRouted="false" />
+        <AssociationConnector Association="djoosModel.FK_Service_Apparats" ManuallyRouted="false" />
+        <AssociationConnector Association="djoosModel.FK_Sends_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="djoosModel.FK_Users_Role" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
